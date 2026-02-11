@@ -1,0 +1,1 @@
+Advised Tarte Cosmetics on entering the clean toiletries market to boost revenue and brand reach. Proposed a product and marketing strategy projected to generate $30M in revenue within 3 years after thorough Market Analysis.
